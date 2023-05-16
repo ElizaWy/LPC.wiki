@@ -1,4 +1,4 @@
-# Organization of the LPC Revised Asset Repository
+# Organization of the LPC Revised Collection
 We're prioritizing intuitive organization to make it easier for game developers to find the resources they need. This page will guide you through our asset organization structure and provide tips on how to locate specific assets.
 
 ## Main Categories
