@@ -27,4 +27,9 @@ Below are general guidelines for the most common material textures in the LPC Re
 * **Color:** Use a variety of grays, from darker to lighter tones. Implement spots of moss or dirt for natural stones. Use a small amount of uneven brown on the bottom to blend with the terrain.
 * **Texture:** Stone textures should feel uneven with some degree of noise. Smooth stone should have a more uniform appearance with slight noise.
 
-Adding soon: Metal, Glass, Fabric
+### Metal
+![Material Guide, Metal](https://github.com/ElizaWy/LPC/assets/12552840/39a195de-7b0b-4a7a-9811-f05038333468)
+* **Color:** Whenever possible, try to stick to the above color ramps for your metals!
+* **Texture:** Metal should be depicted as smooth unless it's old or weathered. For reflective metals, remember to use high contrast between light and dark.
+
+Adding soon: Glass, Fabric
