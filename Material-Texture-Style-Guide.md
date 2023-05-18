@@ -14,12 +14,20 @@ The project uses a bright and diverse palette (available in the Palette folder).
 ## Resolution
 All assets should use 32-pixel tiles. Larger assets should be divisible by this standard size to ensure compatibility.
 
+## Lighting and Shadows
+* **Light Direction:** Lighting should come from the front and slightly to the left. This means highlights should be more prominent on the left side and top of objects, while shadows should be more prominent on the right side and bottom.
+* **Shadow Color:** Shadows should be colored with a value of **#2a1722**. To achieve the correct darkness, the shadow should have an alpha transparency of 120/255. This will create a consistent, semi-transparent shadow that adds depth without obscuring the underlying details.
+* **Shadow Placement:** Shadows should fall on the opposite side of the light source, which is from the front and slightly to the left. The length and angle of the shadow may vary depending on the height and shape of the object.
+* **Dark Environments:** In dark environments, such as caverns or at night, shadows may be #000000 (black) to add to the atmosphere of the setting. However, ensure that sufficient lighting is present to maintain clarity and visibility of game objects.
+
+Remember, consistency in lighting and shadow placement is key to maintaining a cohesive look across all game assets. Use these guidelines to ensure that all your art assets have a unified appearance.
+
 ## Material Texture Guidelines
 Below are general guidelines for the most common material textures in the LPC Revised project:
 
 ### Wood
 ![Material Guide, Wood](https://github.com/ElizaWy/LPC/assets/12552840/c9cd6eca-696b-4608-95ec-b20452285fe5)
-* **Color:** Try to stay to the above ramps, varying the wood as needed.
+* **Color:** Try to stay to the above ramps.
 * **Texture:** Wood texture, if used, should have subtle, horizontal or vertical grain lines. Be careful to avoid making these lines too harsh or contrasted. For a more crisp, clean look, keep the texture to a minimum or none at all.
 
 ### Stone
@@ -32,4 +40,24 @@ Below are general guidelines for the most common material textures in the LPC Re
 * **Color:** Whenever possible, try to stick to the above color ramps for your metals!
 * **Texture:** Metal should be depicted as smooth unless it's old or weathered. For reflective metals, remember to use high contrast between light and dark.
 
-Adding soon: Glass, Fabric
+### Glass
+![Material Guide, Glass](https://github.com/ElizaWy/LPC/assets/12552840/cf18b877-38ee-498c-8de3-613987670689)
+* **Color:** Glass should generally be depicted with lighter tones and high contrast, when appropriate.
+* **Texture:** Glass should be smooth, with 45-degree lines of varying thickness to depict a reflective quality when appropriate.
+* **Opacity:** Transparent glass should have an alpha value of 120/255.
+
+### Fabric / Skin
+![Skin   Clothes Palette Guide](https://github.com/ElizaWy/LPC/assets/12552840/8030a663-0f92-46b3-bae1-bacb357beb8d)
+* **Color:** **Keep to the above ramps!** LPC Revised uses automated scripts to recolor clothing and skin, and any color not in the above ramps will not be recognized.
+* **Texture:** Keep to the general silhouette of clothing without appearing too busy. Silk should appear smoother than cotton or wool. Glossy textures should have high contrast.
+
+### Plants / Foliage
+![Material Guide, Plants](https://github.com/ElizaWy/LPC/assets/12552840/16c45314-e861-4ecd-adf7-41fead6cad57)
+* **Color:** Use varying shades of green from the project's color palette for most plants. Depending on the type of plant or the season depicted, other colors such as reds, yellows, or browns might also be appropriate.
+* **Texture:** Texture should reflect the type of plant. For example, tree bark might have a rough, vertical texture, while leaves could have veins. Grass should appear as strands clumped together. Try to imply the texture within the limitations of the pixel resolution.
+* **Detail:** For larger plants, such as trees, consider adding details like knots in the trunk or variation in leaf shapes. For smaller plants, details can often be suggested with a few well-placed pixels.
+* **Variety:** Try to include a variety of plant life in any natural environment. Different sizes, shapes, and colors of plants can make an environment feel more vibrant and realistic.
+
+***
+
+Remember, these are guidelines, not strict rules. The most important thing is to maintain visual harmony across the project. As long as your assets match the overall aesthetic of the LPC Revised, minor deviations from these guidelines are acceptable.
