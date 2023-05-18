@@ -16,7 +16,7 @@ All assets should use 32-pixel tiles. Larger assets should be divisible by this 
 
 ## Lighting and Shadows
 * **Light Direction:** Lighting should come from the front and slightly to the left. This means highlights should be more prominent on the left side and top of objects, while shadows should be more prominent on the right side and bottom.
-* **Shadow Color:** Shadows should be colored with a value of **#2a1722**. To achieve the correct darkness, the shadow should have an alpha transparency of 120/255. This will create a consistent, semi-transparent shadow that adds depth without obscuring the underlying details.
+* **Shadow Color:** Shadows should be colored with a value of **#2a1722**. To achieve the correct darkness, the shadow should have an alpha transparency of 120/256. This will create a consistent, semi-transparent shadow that adds depth without obscuring the underlying details.
 * **Shadow Placement:** Shadows should fall on the opposite side of the light source, which is from the front and slightly to the left. The length and angle of the shadow may vary depending on the height and shape of the object.
 * **Dark Environments:** In dark environments, such as caverns or at night, shadows may be #000000 (black) to add to the atmosphere of the setting. However, ensure that sufficient lighting is present to maintain clarity and visibility of game objects.
 
@@ -44,7 +44,7 @@ Below are general guidelines for the most common material textures in the LPC Re
 ![Material Guide, Glass](https://github.com/ElizaWy/LPC/assets/12552840/cf18b877-38ee-498c-8de3-613987670689)
 * **Color:** Glass should generally be depicted with lighter tones and high contrast, when appropriate.
 * **Texture:** Glass should be smooth, with 45-degree lines of varying thickness to depict a reflective quality when appropriate.
-* **Opacity:** Transparent glass should have an alpha value of 120/255.
+* **Opacity:** Transparent glass should have an alpha value of 120/256.
 
 ### Fabric / Skin
 ![Skin   Clothes Palette Guide](https://github.com/ElizaWy/LPC/assets/12552840/8030a663-0f92-46b3-bae1-bacb357beb8d)
