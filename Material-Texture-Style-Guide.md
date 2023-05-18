@@ -22,4 +22,9 @@ Below are general guidelines for the most common material textures in the LPC Re
 * **Color:** Try to stay to the above ramps, varying the wood as needed.
 * **Texture:** Wood texture, if used, should have subtle, horizontal or vertical grain lines. Be careful to avoid making these lines too harsh or contrasted. For a more crisp, clean look, keep the texture to a minimum or none at all.
 
-Adding soon: Stone, Metal, Glass, Fabric
+### Stone
+![Material Guide, Stone](https://github.com/ElizaWy/LPC/assets/12552840/080cb9fa-dde0-4bd9-b1fd-2fe39d772a21)
+* **Color:** Use a variety of grays, from darker to lighter tones. Implement spots of moss or dirt for natural stones. Use a small amount of uneven brown on the bottom to blend with the terrain.
+* **Texture:** Stone textures should feel uneven with some degree of noise. Smooth stone should have a more uniform appearance with slight noise.
+
+Adding soon: Metal, Glass, Fabric
