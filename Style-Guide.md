@@ -1,4 +1,4 @@
-# LPC Revised Material Texture Style Guide
+# LPC Revised Style Guide
 This style guide outlines the standards for creating and modifying pixel art material textures for the Liberated Pixel Cup Revised (LPC Revised) project.
 
 ## Overview
@@ -21,6 +21,28 @@ All assets should use 32-pixel tiles. Larger assets should be divisible by this 
 * **Dark Environments:** In dark environments, such as caverns or at night, shadows may be #000000 (black) to add to the atmosphere of the setting. However, ensure that sufficient lighting is present to maintain clarity and visibility of game objects.
 
 Remember, consistency in lighting and shadow placement is key to maintaining a cohesive look across all game assets. Use these guidelines to ensure that all your art assets have a unified appearance.
+
+## Perspective
+LPC and LPC Revised use a top-down orthographic perspective, sometimes called 'three quarter view'. This means that all objects are depicted without perspective foreshortening, maintaining their full size regardless of distance. This gives our project its unique, classic video game aesthetic.
+
+![chest_perspective](https://github.com/ElizaWy/LPC/assets/12552840/ec36444d-7b20-4232-86b7-00245702b2f2)
+
+![60perspective](https://github.com/ElizaWy/LPC/assets/12552840/10c1ccfa-4a6f-4e9e-b6c7-fd0888b048bd)
+
+(Chest and 3d house images are taken from the original LPC style guide, found [here](https://lpc.opengameart.org/static/LPC-Style-Guide/build/styleguide.html).)
+
+## Pixel Ratios
+When drawing in this perspective, certain pixel ratios need to be adhered to:
+* **Diagonals:** Diagonals should have a 1:2 pixel rise over run. This means for every 1 pixel you move up, you should move 2 pixels across.
+* **Squares on the Y and Z axis:** A perfect square on the Y and Z axis will have a 4:3 ratio. This means the width will be 4/3rds the height. For example, the top face of a perfect cube would be 24 pixels high and 32 pixels wide.
+
+## Scale
+To maintain consistency, the following scale is used in the LPC Revised project:
+* **X axis (horizontal):** 32 pixels is approximately equal to 3 feet or 90 cm.
+* **Y and Z axis (vertical and depth):** 24 pixels is also approximately equal to 3 feet or 90 cm.
+This keeps the proportions consistent across all assets, and allows for characters and objects to interact with the environment in a visually cohesive manner.
+
+![Scale Guide](https://github.com/ElizaWy/LPC/assets/12552840/4d8e1fc0-70a4-4c6a-a827-0d8b7c9c7b3e)
 
 ## Material Texture Guidelines
 Below are general guidelines for the most common material textures in the LPC Revised project:
