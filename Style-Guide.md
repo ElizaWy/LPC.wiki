@@ -1,8 +1,5 @@
 This style guide outlines the standards for creating and modifying pixel art material textures for the Liberated Pixel Cup Revised (LPC Revised) project.
 
-# Overview
-The style guide applies to all assets that depict materials such as wood, stone, metal, etc. It is intended to maintain a consistent aesthetic across the project, while allowing artists to retain their unique creative touch.
-
 # Color Palette
 The project uses a bright and diverse palette (available in the Palette folder). When designing assets, please stick to this color palette to maintain visual consistency throughout the project.
 
