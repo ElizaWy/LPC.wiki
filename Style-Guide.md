@@ -15,7 +15,7 @@ The project uses a bright and diverse palette (available in the Palette folder).
 All assets should use 32-pixel tiles. Larger assets should be divisible by this standard size to ensure compatibility.
 
 ## Lighting and Shadows
-* **Light Direction:** Lighting should come from the front and slightly to the left. This means highlights should be more prominent on the left side and top of objects, while shadows should be more prominent on the right side and bottom.
+* **Light Direction:** Lighting should come from the top and slightly to the front and left. This means highlights should be more prominent on the left side and top of objects, while shadows should be more prominent on the right side and bottom.
 * **Shadow Color:** Shadows should be colored with a value of **#2a1722**. To achieve the correct darkness, the shadow should have an alpha transparency of 120/256. This will create a consistent, semi-transparent shadow that adds depth without obscuring the underlying details.
 * **Shadow Placement:** Shadows should fall on the opposite side of the light source, which is from the front and slightly to the left. The length and angle of the shadow may vary depending on the height and shape of the object.
 * **Dark Environments:** In dark environments, such as caverns or at night, shadows may be #000000 (black) to add to the atmosphere of the setting. However, ensure that sufficient lighting is present to maintain clarity and visibility of game objects.
@@ -43,6 +43,22 @@ To maintain consistency, the following scale is used in the LPC Revised project:
 This keeps the proportions consistent across all assets, and allows for characters and objects to interact with the environment in a visually cohesive manner.
 
 ![Scale Guide](https://github.com/ElizaWy/LPC/assets/12552840/4d8e1fc0-70a4-4c6a-a827-0d8b7c9c7b3e)
+
+## Outline
+Most assets in the LPC Revised project include a 1-pixel outline. This outline is typically a darker shade of the primary color used in the asset, and it surrounds the outer edge of the object.
+
+![Outline Guide](https://github.com/ElizaWy/LPC/assets/12552840/a0dc7c6d-bc79-4545-a1d2-85cc1f822465)
+
+### Strong Outlines
+Strong, solid outlines are used around characters and interactable objects. This helps these objects stand out against the background, making them easily identifiable to players. The outline should maintain a consistent 1-pixel thickness around the entirety of the object.
+
+### Soft Outlines
+For props, furniture, and items with softer edges, the outline is lighter around the lit portions of the object. This helps suggest the form of the object and its interaction with light.
+
+When creating a soft outline, choose a color that is darker than the object's fill color but lighter than the standard outline color. Apply this color to the portions of the outline that are being hit by the light source (which, as per our lighting guide, comes from the top and slightly to the front and left).
+
+### Exceptions
+There may be some exceptions to these outline rules based on the specific asset and the desired aesthetic. However, in general, these guidelines should be followed to maintain a unified look and feel across the LPC Revised project.
 
 ## Material Texture Guidelines
 Below are general guidelines for the most common material textures in the LPC Revised project:
